@@ -1,5 +1,40 @@
 # Changelog
 
+## [3.3.0](https://github.com/JWEB0689/rea/compare/rea-agents-3.2.1...rea-agents-3.3.0) (2026-12-16)
+
+
+### Features
+
+* **native:** add inspection primitives, dispatch traces and approved UI observation ([#500](https://github.com/JWEB0689/rea/issues/500)) ([4fbc501](https://github.com/JWEB0689/rea/commit/4fbc501121e96b33665a76cad2e5c3e8ac2e2c6d))
+
+
+### Bug Fixes
+
+* correct native inventories and bridge error classification ([#503](https://github.com/JWEB0689/rea/issues/503)) ([405732a](https://github.com/JWEB0689/rea/commit/405732a7f55e3033c29533b18f7d8313dbd28570))
+
+
+### Continuous Integration
+
+* add Issue to Auto-PR trigger ([2c3d6fa](https://github.com/JWEB0689/rea/commit/2c3d6faf3f736330958b394d553a6cb299364ee6))
+* add Qodo-style Gemini Muse reviewer and 1-click Sign-Off workflow ([71d6dc1](https://github.com/JWEB0689/rea/commit/71d6dc12df703a9752d2e1fe40338e2a6bbd0675))
+* add Repo-Wide Improve trigger (/improve) ([7d8351c](https://github.com/JWEB0689/rea/commit/7d8351c217eacf4e4b11b35c38327ba11a633bc9))
+* add sign-off checkbox job to pr-agent trigger (Gemini Muse) ([ac7e74e](https://github.com/JWEB0689/rea/commit/ac7e74ea4719885cb9c8ff94d9c32bb103a0115a))
+* add Workflow Failure to Auto-PR trigger ([5a980a8](https://github.com/JWEB0689/rea/commit/5a980a8bf94be1b2b958970b1cc216851a2203d1))
+* Copilot review instructions (Gemini Muse second-reviewer standards) ([d9f418f](https://github.com/JWEB0689/rea/commit/d9f418f05c8bf09d5122f8343d5e3ba8dbd3cde1))
+* Gemini Muse Qodo-parity trigger (all commands, auto-review on open, ask-on-line) ([b5413ba](https://github.com/JWEB0689/rea/commit/b5413ba0777bbd060a870261dea5efe9ce65f999))
+* Gemini Muse trigger v5 (generic slash-command forwarding) ([6872916](https://github.com/JWEB0689/rea/commit/6872916bb75780d2c90d315a356f8c1742b7bc6d))
+* Gemini Muse trigger v6 (incremental review on push) ([511c676](https://github.com/JWEB0689/rea/commit/511c676638aa423579717b2d8aa486b079dde4bf))
+* Gemini Muse trigger v8 (unified auto-merge loop) ([a5cee60](https://github.com/JWEB0689/rea/commit/a5cee60aaaae07bc6b4fc864c4b57d21adaa76fe))
+* Gemini Muse trigger v8 (unified auto-merge loop) ([0bba3d8](https://github.com/JWEB0689/rea/commit/0bba3d8a2b347aca22632d4823eb20acf1512fdd))
+* Gemini Muse trigger v8 (unified auto-merge loop) ([6ab5b2c](https://github.com/JWEB0689/rea/commit/6ab5b2cf8a995f8d34aed8730c2e55ad4dc31054))
+* pass optional Manifest router secrets (Gemini fallback) ([b9ca8d5](https://github.com/JWEB0689/rea/commit/b9ca8d579d383746a5adfbbd4d320cdb9d09813a))
+* pass optional Manifest router secrets (Gemini fallback) ([10072bf](https://github.com/JWEB0689/rea/commit/10072bf30d3e5fb4fc86882288ebbf66dc7af30e))
+* remove Copilot instructions (Copilot removed, Gemini Muse only) ([2944206](https://github.com/JWEB0689/rea/commit/2944206a6e0668cfeef9efe5e1b66575e9efe108))
+* remove duplicate auto-pr.yml (covered by Gemini Muse / Auto-PR triggers) ([3ca81ea](https://github.com/JWEB0689/rea/commit/3ca81ea333f9d653a225c9c1e29cf93c76faf06d))
+* remove legacy pr_agent.yml (superseded by pr-agent-repo-trigger.yml) ([1d26a49](https://github.com/JWEB0689/rea/commit/1d26a4936a7c8591056cafebcd55b5b37dca3f02))
+* standardize on pr-agent-repo-trigger.yml (Gemini Muse Qodo-style) ([ed85aab](https://github.com/JWEB0689/rea/commit/ed85aab125e6b5c9eeb5ec03a5898876a66a0049))
+* standardize on pr-agent-repo-trigger.yml (Gemini Muse Qodo-style) ([f9b8ad1](https://github.com/JWEB0689/rea/commit/f9b8ad18ad8bef7c436899042b380d32ede8ebf4))
+
 ## [3.2.1](https://github.com/morluto/rea/compare/rea-agents-3.2.0...rea-agents-3.2.1) (2026-10-03)
 
 
